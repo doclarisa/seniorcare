@@ -125,6 +125,20 @@ export default async function ServiceCategoryPage({
             ))}
           </div>
         )}
+        {c.slug === "home-care-agencies" && providers.length > 0 && (
+          <p className="mt-3 text-sm text-slate-500">
+            Licenses checked against the{" "}
+            <a
+              href="https://data.illinois.gov/Health-and-Human-Services/IDPH-Home-Services-Agency-Directory/9miz-pbzm"
+              target="_blank"
+              rel="noopener"
+              className="underline hover:text-teal-800"
+            >
+              IDPH Home Services Agency Directory
+            </a>{" "}
+            on December 18, 2026.
+          </p>
+        )}
       </section>
 
       <Section title={`What ${c.name.toLowerCase()} do`} items={c.whatTheyDo} />

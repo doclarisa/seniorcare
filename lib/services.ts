@@ -214,7 +214,102 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
 // Approved providers only. Add an entry here after reviewing a submission
 // (confirm the business exists, check its license or credentials where one
 // applies, and rewrite the description in plain language).
-export const PROVIDERS: ServiceProvider[] = [];
+export const PROVIDERS: ServiceProvider[] = [
+  // Home care agencies: each checked against the IDPH Home Services Agency
+  // Directory (data.illinois.gov, updated 2026-11-16) on 2026-12-18.
+  // Recheck license expiry dates periodically -- MySolutions expires 2027-01-31.
+  {
+    slug: "custom-home-care",
+    category: "home-care-agencies",
+    name: "Custom Home Care",
+    city: "Chicago",
+    serviceArea: "Chicago and suburbs",
+    phone: "(773) 561-4663",
+    website: "https://customhomecare.net/",
+    description:
+      "Nurse-owned and nurse-managed agency offering personal care, companionship and dementia care, hourly or live-in.",
+    credentials: "IDPH-licensed home services agency #3000375 (Custom Home Care, LLC)",
+    addedOn: "2026-12-18",
+  },
+  {
+    slug: "open-arms-solutions",
+    category: "home-care-agencies",
+    name: "Open Arms Solutions",
+    city: "Chicago",
+    serviceArea: "Chicago and the North Shore",
+    phone: "(847) 272-4997",
+    website: "https://openarmssolutions.com/",
+    description:
+      "Personal care, dementia and Parkinson's care, respite and help after surgery, on an hourly, live-in or 24-hour basis.",
+    credentials: "IDPH-licensed home services agency #3002687 (WWR Home Care, LLC)",
+    addedOn: "2026-12-18",
+  },
+  {
+    slug: "intouch-home-care",
+    category: "home-care-agencies",
+    name: "Intouch Home Care (Lutheran Social Services of Illinois)",
+    city: "Cook County",
+    phone: "(847) 390-1449",
+    website: "https://www.lssi.org/homecare/",
+    description:
+      "Personal, memory and companion care, respite and household help across Cook County. Visits have a two-hour minimum.",
+    credentials: "IDPH-licensed home services agency #3000540 (Lutheran Social Services of Illinois)",
+    addedOn: "2026-12-18",
+  },
+  {
+    slug: "mysolutions-lutheran-home",
+    category: "home-care-agencies",
+    name: "MySolutions (Lutheran Home)",
+    city: "Arlington Heights",
+    serviceArea: "the Arlington Heights area",
+    phone: "(224) 476-0623",
+    website: "https://luthhomeliving.org/health-services/home-care/",
+    description:
+      "Personal and companion care, meals, rides and light housekeeping, hourly, live-in or around the clock.",
+    credentials:
+      "IDPH-licensed home services agency #3000128 (Lutheran Community Services For The Aged, Inc.)",
+    addedOn: "2026-12-18",
+  },
+  {
+    slug: "homewatch-caregivers-naperville",
+    category: "home-care-agencies",
+    name: "Homewatch CareGivers of Naperville",
+    city: "Naperville",
+    serviceArea: "Naperville, Aurora, Bolingbrook, Downers Grove, Lisle, Lockport, Plainfield, Wheaton and Woodridge",
+    phone: "(331) 214-3272",
+    website: "https://www.homewatchcaregivers.com/naperville/",
+    description:
+      "Personal, dementia and respite care, help recovering after a hospital stay, and care for veterans. Around-the-clock care available.",
+    credentials: "IDPH-licensed home services agency #3001543 (EDV Inc.)",
+    addedOn: "2026-12-18",
+  },
+  {
+    slug: "home-instead-palos-heights",
+    category: "home-care-agencies",
+    name: "Home Instead Palos Heights",
+    city: "Palos Heights",
+    serviceArea: "the southwest suburbs and far Southwest Side, including Oak Lawn, Orland Park, Tinley Park, Beverly and Blue Island",
+    phone: "(708) 671-2648",
+    website: "https://www.homeinstead.com/340",
+    description:
+      "Locally owned franchise offering personal, memory and respite care, errands and 24-hour care. Bills long-term care insurance.",
+    credentials: "IDPH-licensed home services agency #3000978 (Dahleen, Inc.)",
+    addedOn: "2026-12-18",
+  },
+  {
+    slug: "assisting-hands-libertyville",
+    category: "home-care-agencies",
+    name: "Assisting Hands Libertyville",
+    city: "Libertyville",
+    serviceArea: "Libertyville, Deerfield, Highland Park, Lake Forest and Mundelein",
+    phone: "(847) 558-2228",
+    website: "https://assistinghands.com/54",
+    description:
+      "Personal and companion care, dementia and respite care, and help after surgery, including live-in and 24-hour care.",
+    credentials: "IDPH-licensed home services agency #3001566 (Damasius Franchising Inc)",
+    addedOn: "2026-12-18",
+  },
+];
 
 export function getServiceCategory(slug: string): ServiceCategory | undefined {
   return SERVICE_CATEGORIES.find((c) => c.slug === slug);
