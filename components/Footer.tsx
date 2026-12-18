@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Container } from "./Container";
+import { SERVICE_CATEGORIES } from "@/lib/services";
 
 export function Footer() {
   const pathname = usePathname();
@@ -23,9 +24,16 @@ export function Footer() {
               info@chicagocareforseniors.com
             </a>
           </p>
+          <p className="mt-4">
+            Looking for things to do, not care? Our sister site{" "}
+            <a href="https://www.chicagoactiveseniors.com/" className="font-medium text-teal-800 hover:underline">
+              Chicago Active Seniors
+            </a>{" "}
+            lists free senior activities, classes and events across Chicagoland.
+          </p>
         </div>
 
-        <div className="grid grid-cols-2 gap-6 sm:flex sm:gap-12">
+        <div className="grid grid-cols-2 gap-6 sm:flex sm:gap-10">
           <div>
             <p className="font-semibold text-slate-800">Families</p>
             <ul className="mt-2 space-y-2">
@@ -52,6 +60,23 @@ export function Footer() {
               <li>
                 <Link href="/contact" className="hover:text-teal-800">
                   Contact
+                </Link>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <p className="font-semibold text-slate-800">Local services</p>
+            <ul className="mt-2 space-y-2">
+              {SERVICE_CATEGORIES.map((c) => (
+                <li key={c.slug}>
+                  <Link href={`/services/${c.slug}`} className="hover:text-teal-800">
+                    {c.name}
+                  </Link>
+                </li>
+              ))}
+              <li>
+                <Link href="/services/get-listed" className="hover:text-teal-800">
+                  Get listed free
                 </Link>
               </li>
             </ul>

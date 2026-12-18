@@ -1,4 +1,5 @@
 import { SITE_URL, buildUrlsetXml, xmlResponse } from "@/lib/sitemap";
+import { SERVICE_CATEGORIES } from "@/lib/services";
 
 const STATIC_PAGES: { path: string; priority: number; changefreq: "weekly" | "monthly" | "yearly" }[] = [
   { path: "/", priority: 1.0, changefreq: "weekly" },
@@ -11,6 +12,9 @@ const STATIC_PAGES: { path: string; priority: number; changefreq: "weekly" | "mo
   { path: "/pricing", priority: 0.4, changefreq: "monthly" },
   { path: "/list-your-facility", priority: 0.4, changefreq: "monthly" },
   { path: "/ebook", priority: 0.6, changefreq: "monthly" },
+  { path: "/services", priority: 0.6, changefreq: "monthly" },
+  ...SERVICE_CATEGORIES.map((c) => ({ path: `/services/${c.slug}`, priority: 0.7, changefreq: "weekly" as const })),
+  { path: "/services/get-listed", priority: 0.3, changefreq: "yearly" },
 ];
 
 export async function GET() {
