@@ -90,6 +90,11 @@ export default async function ServiceCategoryPage({
             </p>
           </div>
         ) : (
+          <>
+          <p className="mt-2 max-w-3xl text-sm text-slate-600">
+            Independent businesses, listed free. We are not affiliated with them and earn nothing
+            from them.
+          </p>
           <div className="mt-4 grid grid-cols-1 gap-4 md:grid-cols-2">
             {providers.map((p) => (
               <article
@@ -97,7 +102,10 @@ export default async function ServiceCategoryPage({
                 id={p.slug}
                 className="scroll-mt-20 rounded-xl border border-slate-200 bg-white p-5 shadow-sm"
               >
-                <h3 className="text-lg font-bold text-slate-900">{p.name}</h3>
+                <span className="inline-block rounded-full bg-slate-100 px-2 py-0.5 text-xs font-semibold uppercase tracking-wide text-slate-600">
+                  Business
+                </span>
+                <h3 className="mt-2 text-lg font-bold text-slate-900">{p.name}</h3>
                 <p className="mt-1 text-sm text-slate-500">
                   {p.city}
                   {p.serviceArea ? ` · Serves ${p.serviceArea}` : ""}
@@ -124,6 +132,7 @@ export default async function ServiceCategoryPage({
               </article>
             ))}
           </div>
+          </>
         )}
         {c.slug === "home-care-agencies" && providers.length > 0 && (
           <p className="mt-3 text-sm text-slate-500">
@@ -158,8 +167,10 @@ export default async function ServiceCategoryPage({
       </section>
 
       <p className="mt-8 max-w-3xl text-sm text-slate-500">
-        A listing is not an endorsement. Always confirm licenses, insurance and pricing directly with
-        the provider before you hire.
+        These are independent businesses. Chicago Care for Seniors is not affiliated with any of
+        them, and we are not paid by them: no fees, commissions or referral payments. A listing is
+        not an endorsement. Always confirm licenses, insurance and pricing directly with the
+        business before you hire.
       </p>
 
       <section className="mt-10 border-t border-slate-200 pt-6">
