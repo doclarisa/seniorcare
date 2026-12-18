@@ -45,6 +45,9 @@ export default async function HomePage() {
       <section className="bg-teal-800 text-white">
         <Container className="py-10 sm:py-12">
           <h1 className="text-3xl font-extrabold leading-tight sm:text-4xl">
+            <span className="mb-1 block text-base font-semibold uppercase tracking-wide text-teal-100">
+              Chicago Care for Seniors
+            </span>
             Find trusted senior care in Chicagoland
           </h1>
           <p className="mt-3 max-w-xl text-teal-100">

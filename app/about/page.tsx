@@ -1,12 +1,16 @@
 import Link from "next/link";
 import { Container } from "@/components/Container";
 
-export const metadata = { title: "About Chicago Care for Seniors" };
+export const metadata = {
+  title: "Why I Built This Directory",
+  description:
+    "After my father needed care and I couldn't see any facility's inspection record, I built a plain-language guide to Chicago-area senior care based on public licensing and inspection records.",
+};
 
 export default function AboutPage() {
   return (
     <Container className="py-8">
-      <h1 className="text-2xl font-bold text-slate-900">About Chicago Care for Seniors</h1>
+      <h1 className="text-2xl font-bold text-slate-900">Why I built this directory</h1>
 
       <div className="mt-4 max-w-2xl space-y-4 text-slate-700">
         <p>
