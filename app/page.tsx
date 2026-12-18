@@ -4,6 +4,7 @@ import { Container } from "@/components/Container";
 import { FacilityCard } from "@/components/FacilityCard";
 import { CARE_LEVEL_FILTERS, COUNTIES, getFeaturedFacilities } from "@/lib/facilities";
 import { SITE_URL } from "@/lib/sitemap";
+import { SERVICE_CATEGORIES } from "@/lib/services";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -133,6 +134,29 @@ export default async function HomePage() {
           </Container>
         </section>
       )}
+
+      <section className="border-t border-slate-200 py-10">
+        <Container>
+          <div className="flex items-center justify-between">
+            <h2 className="text-xl font-bold text-slate-900">Local help before, during or instead of a move</h2>
+            <Link href="/services" className="text-sm font-semibold text-teal-800">
+              All services &rarr;
+            </Link>
+          </div>
+          <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {SERVICE_CATEGORIES.map((c) => (
+              <Link
+                key={c.slug}
+                href={`/services/${c.slug}`}
+                className="flex flex-col rounded-lg border border-slate-200 p-4 hover:border-teal-800"
+              >
+                <span className="font-semibold text-slate-900">{c.name}</span>
+                <span className="mt-1 text-sm text-slate-600">{c.tagline}</span>
+              </Link>
+            ))}
+          </div>
+        </Container>
+      </section>
 
       <section className="border-t border-slate-200 py-10">
         <Container>

@@ -7,6 +7,7 @@ import { Container } from "./Container";
 
 const NAV_LINKS = [
   { href: "/search", label: "Find Care" },
+  { href: "/services", label: "Local Services" },
   { href: "/pricing", label: "For Facilities" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },

@@ -5,6 +5,7 @@ import { getFacilityBySlug } from "@/lib/facilities";
 import { getListingBySlug } from "@/lib/listings";
 import { formatPrice, googleMapsHref, telHref, websiteHref } from "@/lib/format";
 import { ListingDetail } from "@/components/ListingDetail";
+import { LocalHelpLink } from "@/components/LocalHelpLink";
 
 function asStringArray(value: unknown): string[] {
   return Array.isArray(value) ? (value as string[]) : [];
@@ -229,6 +230,7 @@ export default async function FacilityDetailPage({
             {facility.address && (
               <p className="mt-4 text-sm text-slate-600">{facility.address}</p>
             )}
+            <LocalHelpLink />
           </div>
         </div>
       </div>

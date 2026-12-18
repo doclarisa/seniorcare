@@ -1,6 +1,7 @@
 import { Container } from "@/components/Container";
 import { CARE_TYPE_LABELS } from "@/lib/listings";
 import { googleMapsHref, telHref, websiteHref } from "@/lib/format";
+import { LocalHelpLink } from "@/components/LocalHelpLink";
 import type { Listing } from "@/lib/generated/prisma/client";
 
 interface EnrichedData {
@@ -184,6 +185,7 @@ export function ListingDetail({ listing }: { listing: Listing }) {
             </div>
 
             {listing.address && <p className="mt-4 text-sm text-slate-600">{listing.address}</p>}
+            <LocalHelpLink />
           </div>
         </div>
       </div>

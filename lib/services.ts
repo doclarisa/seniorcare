@@ -176,7 +176,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
     metaDescription:
       "Find stairlift, grab bar, ramp and walk-in shower installers serving Chicago and the suburbs, plus how to pay for home modifications that help seniors age in place.",
     intro: [
-      "Falls are the most common reason an older adult has to leave home suddenly. A few well-placed changes, like grab bars, better lighting, a ramp or a stairlift, can let someone stay home safely for years longer.",
+      "A fall at home can turn a plan to stay put into a sudden move. A few well-placed changes, like grab bars, better lighting, a ramp or a stairlift, can make it safer for someone to keep living at home.",
       "These installers focus on aging-in-place work and know which changes matter most.",
     ],
     whatTheyDo: [
@@ -205,7 +205,7 @@ export const SERVICE_CATEGORIES: ServiceCategory[] = [
       },
       {
         q: "Are grab bars worth installing before anyone has fallen?",
-        a: "Yes. The bathroom is where most home falls happen, and grab bars properly anchored into studs are one of the cheapest, most effective changes you can make.",
+        a: "Yes. Bathrooms combine wet, hard floors with standing up and sitting down, and grab bars anchored into studs are one of the least expensive safety changes you can make.",
       },
     ],
   },
