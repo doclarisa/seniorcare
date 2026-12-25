@@ -145,7 +145,7 @@ export default async function ServiceCategoryPage({
             >
               IDPH Home Services Agency Directory
             </a>{" "}
-            on December 18, 2026.
+            on December 18, 2026 (European Best Care on December 25, 2026).
           </p>
         )}
       </section>
