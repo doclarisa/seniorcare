@@ -309,6 +309,21 @@ export const PROVIDERS: ServiceProvider[] = [
     credentials: "IDPH-licensed home services agency #3001566 (Damasius Franchising Inc)",
     addedOn: "2026-12-18",
   },
+  // First submission through the get-listed form. License checked in the same
+  // IDPH directory on 2026-12-25; it expires 2027-10-31.
+  {
+    slug: "european-best-care",
+    category: "home-care-agencies",
+    name: "European Best Care",
+    city: "Naperville",
+    serviceArea: "Naperville and nearby western suburbs in DuPage and Will counties",
+    phone: "(630) 202-2421",
+    website: "https://www.europeanbestcare.com/",
+    description:
+      "Non-medical home care since 2004: personal care, companionship, meals, light housekeeping, respite and dementia care. Hourly, live-in or 24-hour.",
+    credentials: "IDPH-licensed home services agency #3001862 (European Best Care Inc.)",
+    addedOn: "2026-12-25",
+  },
 ];
 
 export function getServiceCategory(slug: string): ServiceCategory | undefined {
