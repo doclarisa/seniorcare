@@ -11,7 +11,7 @@ export const GUIDES: GuideMeta[] = [
   {
     slug: "nursing-home-quality-report-illinois",
     title: "Nursing Home Quality & Enforcement Report: Chicago Metro, 2026",
-    dek: "We analyzed CMS's complete federal record for all 312 certified nursing homes across 7 Chicago-area counties -- ratings, ownership, and $31.6M in fines, broken down.",
+    dek: "We analyzed CMS's June 2026 federal record for all 316 certified nursing homes across 7 Chicago-area counties -- ratings, ownership, and $31.8M in fines, broken down.",
   },
   {
     slug: "how-to-read-idph-inspection-reports",

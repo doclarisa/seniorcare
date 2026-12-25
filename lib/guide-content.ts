@@ -434,23 +434,24 @@ export const GUIDE_CONTENT: Record<string, GuideContent> = {
     sections: [
       {
         paragraphs: [
-          "Every Medicare- and Medicaid-certified nursing home in the country reports detailed quality, staffing, and inspection data to CMS every month. We pulled the complete current CMS record for all 312 certified nursing homes across Cook, DuPage, Lake, Will, Kane, McHenry, and Kendall counties and analyzed it directly -- no sampling, no survey, just the full government dataset for the region. Here's what it actually shows.",
-          "This is a snapshot of public CMS data as of our last pull; ratings and enforcement records change as new inspections happen. Every number below links back to the underlying facility pages, which show the current record and \"last verified\" date for that specific home.",
+          "Every Medicare- and Medicaid-certified nursing home in the country reports detailed quality, staffing, and inspection data to CMS every month. We pulled the complete June 2026 CMS record for all 316 certified nursing homes across Cook, DuPage, Lake, Will, Kane, McHenry, and Kendall counties and analyzed it directly -- no sampling, no survey, just the full government dataset for the region. Here's what it actually shows.",
+          "This is a snapshot of public CMS data from the June 2026 file (processed June 1, 2026). CMS publishes updates regularly, so newer figures may be available; ratings and enforcement records change as new inspections happen. Every number below links back to the underlying facility pages, which show the current record and \"last verified\" date for that specific home.",
         ],
       },
       {
         heading: "Nearly half of nursing homes in the region rate below average",
         paragraphs: [
-          "CMS's 5-star system rates 1 as \"much below average\" and 5 as \"much above average.\" Across the 312 facilities we tracked, the overall-rating distribution skews low: 82 facilities (26%) hold the lowest 1-star rating, and another 65 (21%) hold 2 stars -- meaning 47% of nursing homes in the region rate below average on CMS's own scale, against 57 facilities (18%) at the top 5-star tier.",
+          "CMS's 5-star system rates 1 as \"much below average\" and 5 as \"much above average.\" Across the 316 facilities in the file, the overall-rating distribution skews low: 82 facilities (26%) hold the lowest 1-star rating, and another 66 (21%) hold 2 stars -- meaning 47% of nursing homes in the region rate below average on CMS's own scale, against 59 facilities (19%) at the top 5-star tier. One facility had no overall rating in this file; it is counted in the totals but left out of the averages below.",
         ],
         table: {
           headers: ["Overall rating", "Number of facilities", "Share of total"],
           rows: [
             ["1 star", "82", "26%"],
-            ["2 stars", "65", "21%"],
-            ["3 stars", "52", "17%"],
-            ["4 stars", "55", "18%"],
-            ["5 stars", "57", "18%"],
+            ["2 stars", "66", "21%"],
+            ["3 stars", "52", "16%"],
+            ["4 stars", "56", "18%"],
+            ["5 stars", "59", "19%"],
+            ["Not rated", "1", "Under 1%"],
           ],
         },
       },
@@ -462,10 +463,10 @@ export const GUIDE_CONTENT: Record<string, GuideContent> = {
         table: {
           headers: ["County", "Facilities", "Average rating", "Share at 1-2 stars"],
           rows: [
-            ["Cook", "198", "2.65", "52%"],
+            ["Cook", "202", "2.67", "52%"],
             ["Will", "16", "2.75", "50%"],
-            ["Kane", "24", "3.00", "38%"],
             ["Kendall", "2", "3.00", "50%"],
+            ["Kane", "25", "3.08", "36%"],
             ["McHenry", "10", "3.10", "40%"],
             ["DuPage", "38", "3.16", "37%"],
             ["Lake", "23", "3.26", "35%"],
@@ -475,22 +476,22 @@ export const GUIDE_CONTENT: Record<string, GuideContent> = {
       {
         heading: "The ownership gap",
         paragraphs: [
-          "The single sharpest split in the data isn't geography -- it's ownership. Non-profit and government-operated nursing homes in the region average 4.32 and 4.33 stars respectively; for-profit facilities, which make up the large majority of homes in the region (267 of 312), average just 2.56 stars. That's not a subtle difference: it's the gap between \"below average\" and \"above average\" on CMS's own scale, tracking almost exactly with who owns the building.",
-          "This is a pattern, not proof of causation for any individual facility -- ownership type is one input CMS's rating already reflects indirectly through staffing and inspection outcomes, not a separate penalty. But it's a large, consistent gap across a real sample of 267 for-profit vs. 44 non-profit/government facilities, and it's worth knowing before assuming an unfamiliar facility name is representative of the broader pattern in either direction.",
+          "The single sharpest split in the data isn't geography -- it's ownership. Non-profit and government-operated nursing homes in the region both average 4.33 stars; for-profit facilities, which make up the large majority of homes in the region (270 of 316), average just 2.57 stars. That's not a subtle difference: it's the gap between \"below average\" and \"above average\" on CMS's own scale, tracking almost exactly with who owns the building.",
+          "This is a pattern, not proof of causation for any individual facility -- ownership type is one input CMS's rating already reflects indirectly through staffing and inspection outcomes, not a separate penalty. But it's a large, consistent gap across a real sample of 270 for-profit vs. 46 non-profit/government facilities, and it's worth knowing before assuming an unfamiliar facility name is representative of the broader pattern in either direction.",
         ],
         table: {
           headers: ["Ownership type", "Facilities", "Average rating"],
           rows: [
-            ["For-profit", "267", "2.56"],
-            ["Non-profit", "41", "4.32"],
+            ["For-profit", "270", "2.57"],
+            ["Non-profit", "43", "4.33"],
             ["Government", "3", "4.33"],
           ],
         },
       },
       {
-        heading: "$31.6 million in fines, concentrated but not isolated",
+        heading: "$31.8 million in fines, concentrated but not isolated",
         paragraphs: [
-          "CMS tracks fines and other enforcement penalties (like payment denials) against nursing homes that fail to correct serious deficiencies. Across the region, facilities have accumulated $31,614,866 in total fines on record, spread across 887 separate penalty actions. Two-thirds of nursing homes in the region (205 of 312, 66%) have at least one fine on record -- this isn't a small number of outliers; it's the norm, not the exception, though the size of individual fines varies enormously. The largest single fine in the dataset accounts for under 3% of the regional total, so this isn't one facility skewing the picture.",
+          "CMS tracks fines and other enforcement penalties (like payment denials) against nursing homes that fail to correct serious deficiencies. Across the region, facilities have accumulated $31,778,791 in total fines on record, spread across 893 separate penalty actions. Two-thirds of nursing homes in the region (208 of 316, 66%) have at least one fine on record -- this isn't a small number of outliers; it's the norm, not the exception, though the size of individual fines varies enormously. The largest total for any one facility accounts for under 3% of the regional total, so this isn't one facility skewing the picture.",
         ],
       },
       {
@@ -515,7 +516,7 @@ export const GUIDE_CONTENT: Record<string, GuideContent> = {
       {
         heading: "Methodology",
         paragraphs: [
-          "Source: CMS Provider Data Catalog, Nursing Home Provider Information dataset, filtered to Cook, DuPage, Lake, Will, Kane, McHenry, and Kendall counties (312 certified nursing homes). Ratings, deficiency counts, and fines are CMS's own published figures, not our estimates. Ownership-type categorization groups CMS's more granular ownership categories (e.g. \"For profit - Limited Liability company,\" \"Non profit - Corporation\") into three buckets: for-profit, non-profit, and government. See our full methodology for how this fits into the rest of our data pipeline, and how often it's refreshed.",
+          "Source: CMS Provider Data Catalog, Nursing Home Provider Information dataset, filtered to Cook, DuPage, Lake, Will, Kane, McHenry, and Kendall counties (316 certified nursing homes). Data date: June 2026 file, processed by CMS June 1, 2026. Ratings, deficiency counts, and fines are CMS's own published figures, not our estimates. Ownership-type categorization groups CMS's more granular ownership categories (e.g. \"For profit - Limited Liability company,\" \"Non profit - Corporation\") into three buckets: for-profit, non-profit, and government. See our full methodology for how this fits into the rest of our data pipeline, and how often it's refreshed.",
         ],
       },
     ],
